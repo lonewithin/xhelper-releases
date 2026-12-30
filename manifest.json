@@ -1,7 +1,7 @@
 {
-  "apk_filename": "xhelper-user-v0.3.1.apk",
-  "apk_sha256": "5aedc8eaac37455c30ae2541551e65761cf70c65740ab8e5e17a6192a5f31e34",
-  "apk_size_bytes": 98433080,
+  "apk_filename": "xhelper-user-v0.4.0.apk",
+  "apk_sha256": "f92baa84a5206fd47047b17aaffcc093b1b9b934364947bea69811fc0fef1f79",
+  "apk_size_bytes": 100856980,
   "approvals": {},
   "caption_slices": {},
   "emergency": null,
@@ -14,23 +14,26 @@
     "wins": true
   },
   "grace_hours": 36,
-  "issued_at": "2026-12-30T20:00:16+01:00",
-  "latest_version": "0.3.1",
+  "issued_at": "2026-12-30T20:51:48+01:00",
+  "latest_version": "0.4.0",
   "messages": {},
-  "min_supported_version": "0.3.1",
-  "notes": "v0.3.1: Fixed fresh-install account state, honest engine status, approval/offline-grace banner, reliable embedded engine startup with diagnostics, and owner inbox routing.",
+  "min_supported_version": "0.4.0",
+  "notes": "v0.4.0: Live X posting engine, clean sanitized Drafts with Edit & exact Copy, working Notifications & Updates with quiet hours & Android 13+ loud win alerts, Mirror Main Account, per-account Logout, Lookback in More, searchable Help & Guide, automatic encrypted user->owner messaging, and Chaquopy Python 3.11 + python-dotenv/httpx runtime fix.",
+  "owner_inbox_csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSwqJhQCE4swZuy6jI9E1ursJX1HOFpg32Ftj952Jw9cUjFLVnOpZDnFVd8099naAXezDHuAUPeWP2T/pub?gid=1772022793&single=true&output=csv",
   "owner_msg_pk": "Gh8Icdb_ug7b42aFIgqvXHVxB2GG5pfcqU7Ll1Ek3CE",
-  "published_at": "2026-12-30T18:59:56Z",
+  "published_at": "2026-12-30T19:51:48Z",
   "schema": "xhelper-manifest-v1",
-  "seq": 2,
+  "seq": 3,
   "signature": "JfI6dUEReTT66yyTGYfb6MvovSDzw-Q9Ml9ctJyDF2ekUYoRHPQHZSm7I7iJFCvxLPgppmZiPtL9rhSezxlpCg",
+  "user_inbox_form_field": "entry.861361082",
+  "user_inbox_form_url": "https://docs.google.com/forms/d/e/1FAIpQLScLhNxoylYsTy7Mm4JCKjXBNOaykz_055Sg8OmBGhiZydg3Jg/formResponse",
   "user_inbox_relay_url": "",
   "version": {
     "apk_drive_url": "",
-    "apk_public_url": "https://github.com/lonewithin/xhelper-releases/releases/download/v0.3.1/xhelper-user-v0.3.1.apk",
-    "release_notes": "v0.3.1: Clean fresh-install account state (no default handle), honest engine standby/no-account status, Waiting for approval card for unapproved installs, faster embedded engine startup with Engine Diagnostics, and owner inbox routing.",
-    "sha256": "5aedc8eaac37455c30ae2541551e65761cf70c65740ab8e5e17a6192a5f31e34",
-    "version": "0.3.1"
+    "apk_public_url": "https://github.com/lonewithin/xhelper-releases/releases/download/v0.4.0/xhelper-user-v0.4.0.apk",
+    "release_notes": "v0.4.0: Live X posting engine, clean sanitized Drafts with Edit & exact Copy, working Notifications & Updates with quiet hours & Android 13+ loud win alerts, Mirror Main Account, per-account Logout, Lookback in More, searchable Help & Guide, automatic encrypted user->owner messaging, and Chaquopy Python 3.11 + python-dotenv/httpx runtime fix.",
+    "sha256": "f92baa84a5206fd47047b17aaffcc093b1b9b934364947bea69811fc0fef1f79",
+    "version": "0.4.0"
   },
-  "version_code": 4
+  "version_code": 5
 }
