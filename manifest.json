@@ -1,0 +1,28 @@
+{
+  "approvals": {},
+  "caption_slices": {},
+  "emergency": null,
+  "features": {
+    "broadcast": true,
+    "messages": true,
+    "second_account": true,
+    "share_sheet": true,
+    "stats": true,
+    "wins": true
+  },
+  "grace_hours": 36,
+  "issued_at": "2026-12-30T19:25:51+01:00",
+  "messages": {},
+  "owner_msg_pk": "Gh8Icdb_ug7b42aFIgqvXHVxB2GG5pfcqU7Ll1Ek3CE",
+  "schema": "xhelper-manifest-v1",
+  "seq": 1,
+  "signature": "JfI6dUEReTT66yyTGYfb6MvovSDzw-Q9Ml9ctJyDF2ekUYoRHPQHZSm7I7iJFCvxLPgppmZiPtL9rhSezxlpCg",
+  "user_inbox_relay_url": "",
+  "version": {
+    "apk_drive_url": "",
+    "apk_public_url": "https://github.com/lonewithin/xhelper-releases/releases/download/v0.3.0/xhelper-user-v0.3.0.apk",
+    "release_notes": "Stage 3 release: bundled Python (no Termux), multiple casino IDs, per-chain wallets, emergency banner, QR approvals, and signed sync.",
+    "sha256": "0e1f18d436c2ff0c19836791b68eb772210bf69c3592de8c3b2967195c41c294",
+    "version": "0.3.0"
+  }
+}
