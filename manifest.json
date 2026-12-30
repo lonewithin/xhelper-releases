@@ -1,4 +1,7 @@
 {
+  "apk_filename": "xhelper-user-v0.3.1.apk",
+  "apk_sha256": "5aedc8eaac37455c30ae2541551e65761cf70c65740ab8e5e17a6192a5f31e34",
+  "apk_size_bytes": 98433080,
   "approvals": {},
   "caption_slices": {},
   "emergency": null,
@@ -11,18 +14,23 @@
     "wins": true
   },
   "grace_hours": 36,
-  "issued_at": "2026-12-30T19:25:51+01:00",
+  "issued_at": "2026-12-30T20:00:16+01:00",
+  "latest_version": "0.3.1",
   "messages": {},
+  "min_supported_version": "0.3.1",
+  "notes": "v0.3.1: Fixed fresh-install account state, honest engine status, approval/offline-grace banner, reliable embedded engine startup with diagnostics, and owner inbox routing.",
   "owner_msg_pk": "Gh8Icdb_ug7b42aFIgqvXHVxB2GG5pfcqU7Ll1Ek3CE",
+  "published_at": "2026-12-30T18:59:56Z",
   "schema": "xhelper-manifest-v1",
-  "seq": 1,
+  "seq": 2,
   "signature": "JfI6dUEReTT66yyTGYfb6MvovSDzw-Q9Ml9ctJyDF2ekUYoRHPQHZSm7I7iJFCvxLPgppmZiPtL9rhSezxlpCg",
   "user_inbox_relay_url": "",
   "version": {
     "apk_drive_url": "",
-    "apk_public_url": "https://github.com/lonewithin/xhelper-releases/releases/download/v0.3.0/xhelper-user-v0.3.0.apk",
-    "release_notes": "Stage 3 release: bundled Python (no Termux), multiple casino IDs, per-chain wallets, emergency banner, QR approvals, and signed sync.",
-    "sha256": "0e1f18d436c2ff0c19836791b68eb772210bf69c3592de8c3b2967195c41c294",
-    "version": "0.3.0"
-  }
+    "apk_public_url": "https://github.com/lonewithin/xhelper-releases/releases/download/v0.3.1/xhelper-user-v0.3.1.apk",
+    "release_notes": "v0.3.1: Clean fresh-install account state (no default handle), honest engine standby/no-account status, Waiting for approval card for unapproved installs, faster embedded engine startup with Engine Diagnostics, and owner inbox routing.",
+    "sha256": "5aedc8eaac37455c30ae2541551e65761cf70c65740ab8e5e17a6192a5f31e34",
+    "version": "0.3.1"
+  },
+  "version_code": 4
 }
